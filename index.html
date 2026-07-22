@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hired Muscle Movers LLC | Hired Muscle Movers LLC: Moving Company in Augusta, KS</title>
+  
+  <!-- Font Awesome Icons & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET & CORE VARIABLES */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-dark: #0a0b0e;
+      --bg-card: #13161c;
+      --accent-gold: #e5a93c;
+      --accent-gold-glow: rgba(229, 169, 60, 0.25);
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border-color: rgba(255, 255, 255, 0.08);
+      --radius-lg: 16px;
+      --radius-sm: 8px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .brand-text {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* HEADER & NAV */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 11, 14, 0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 90px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo img {
+      height: 55px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #fff 40%, var(--accent-gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .nav-cta {
+      background: linear-gradient(135deg, var(--accent-gold), #b87c14);
+      color: #000 !important;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      box-shadow: 0 4px 20px var(--accent-gold-glow);
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 25px rgba(229, 169, 60, 0.4);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: 100px 0 80px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(229, 169, 60, 0.1);
+      border: 1px solid var(--accent-gold);
+      color: var(--accent-gold);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      font-weight: 800;
+    }
+
+    .hero-content h1 span {
+      color: var(--accent-gold);
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+    }
+
+    .hero-btn-group {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent-gold), #b87c14);
+      color: #000;
+      padding: 16px 36px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 1rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 30px var(--accent-gold-glow);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border-color);
+      padding: 16px 32px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+    }
+
+    .hero-image-wrapper img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    /* ABOUT US SECTION */
+    .about-section {
+      padding: 100px 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+    }
+
+    /* SERVICES SECTION */
+    .services-section {
+      padding: 120px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 60px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--accent-gold);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .service-card-body {
+      padding: 28px;
+    }
+
+    .service-card-body h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card-body p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .explore-services-container {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-section {
+      padding: 100px 0;
+      background: var(--bg-card);
+      border-top: 1px solid var(--border-color);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .review-card {
+      background: var(--bg-dark);
+      padding: 30px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+    }
+
+    .stars {
+      color: var(--accent-gold);
+      margin-bottom: 16px;
+    }
+
+    .review-card p {
+      color: var(--text-muted);
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .reviewer-name {
+      font-weight: 700;
+    }
+
+    /* FAQS SECTION */
+    .faq-section {
+      padding: 100px 0;
+    }
+
+    .faq-accordion {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      margin-bottom: 16px;
+      padding: 24px;
+    }
+
+    .faq-item h4 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      color: var(--accent-gold);
+    }
+
+    .faq-item p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* MAP SECTION */
+    .map-section {
+      width: 100%;
+      height: 450px;
+      filter: grayscale(80%) invert(90%) contrast(120%);
+      margin-top: 60px;
+    }
+
+    .map-section iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #050608;
+      border-top: 1px solid var(--border-color);
+      padding: 80px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1.5fr;
+      gap: 60px;
+      margin-bottom: 60px;
+    }
+
+    .footer-brand p {
+      color: var(--text-muted);
+      margin: 20px 0;
+      max-width: 350px;
+    }
+
+    .footer-title {
+      font-size: 1.2rem;
+      margin-bottom: 24px;
+      color: #fff;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .contact-info-list {
+      list-style: none;
+    }
+
+    .contact-info-list li {
+      display: flex;
+      gap: 12px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .contact-info-list i {
+      color: var(--accent-gold);
+      margin-top: 4px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-color);
+      padding-top: 30px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 992px) {
+      .hero-grid, .about-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/627715334016-e1730831901913.png" alt="Hired Muscle Movers LLC Logo">
+        <span class="brand-title">Hired Muscle Movers LLC</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:3163508104" class="nav-cta"><i class="fa-solid fa-phone"></i> (316) 350-8104</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fa-solid fa-bolt"></i> Heavy Lifting Specialists</div>
+        <h1>Turning Your Moving Difficulties into <span>Smooth Experiences with Care</span></h1>
+        <p>At Hired Muscle Movers LLC, we’re not your average moving company. We handle the heavy lifting, cleanouts, and specialty relocations that others won't touch—24/7 across town or country.</p>
+        <div class="hero-btn-group">
+          <a href="https://hiredmuscleusa.com/" class="btn-primary"><i class="fa-solid fa-truck-ramp-box"></i> Explore Website</a>
+          <a href="Gallery" class="btn-secondary">https://hiredmuscleusa.com/gallery/</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/long-distance-moving-company-truck-1-scaled-1.jpg" alt="Hired Muscle Movers Truck">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section class="about-section">
+    <div class="container about-grid">
+      <div>
+        <h2 class="section-title">Who We Are</h2>
+        <a href="https://hiredmuscleusa.com/about-us/" class="btn-primary" style="margin-top: 10px;">Learn More About Us</a>
+      </div>
+      <div class="about-text">
+        <p>At <strong>Hired Muscle Movers LLC</strong>, we take the stress completely out of your move. Whether it's relocating grand pianos, moving massive gun safes, or handling complex long-distance transitions, our team approaches every task with unmatched professionalism, precision, and grit.</p>
+        <p>Operating 24/7 out of Augusta, KS, we provide tailored heavy lifting, property cleanouts, and junk removal solutions designed around your schedule.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Premier Services</h2>
+        <p>Full-service relocation, junk removal, and heavy item handling executed with power and care.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/73nzLQf3vX.jpg" alt="Mover Services">
+          <div class="service-card-body">
+            <h3>Full-Service Moving</h3>
+            <p>Seamless residential and commercial moves handled with ultimate safety, security, and care.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/House-Cleanout-scaled-1-2048x1536.jpg" alt="Cleanouts Services">
+          <div class="service-card-body">
+            <h3>Property Cleanouts</h3>
+            <p>Complete property, estate, and commercial space cleanout solutions handled quickly and efficiently.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/Residential-Junk-Removal-Little-Rock-Dumpster-Rental-Junk-Removal-Services-1024x768-1.jpg" alt="Junk Removal Services">
+          <div class="service-card-body">
+            <h3>Junk Removal</h3>
+            <p>De-clutter your home or job site. We haul away unwanted items, trash, and structural debris.</p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card">
+          <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/IMG_7622.jpg" alt="Large and Heavy Item Moving">
+          <div class="service-card-body">
+            <h3>Large & Heavy Item Moving</h3>
+            <p>Specialized handling for grand pianos, heavy gun safes, industrial equipment, and bulky items.</p>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card">
+          <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/long-distance-moving-company-truck-1-scaled-1.jpg" alt="Long Distance Moving">
+          <div class="service-card-body">
+            <h3>Long Distance Moving</h3>
+            <p>Reliable nationwide relocation services designed to deliver your valuables safely across state lines.</p>
+          </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card">
+          <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/iAwtdppm3cmwKUbBeEHG2o-970-80_jpg_970x.webp" alt="Mattress Removal Services">
+          <div class="service-card-body">
+            <h3>Mattress Removal</h3>
+            <p>Hassle-free, eco-conscious removal and disposal of old mattresses, box springs, and bedding sets.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="explore-services-container">
+        <a href="https://hiredmuscleusa.com/our-services/" class="btn-primary">Explore All Services <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER REVIEWS -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p>Real feedback from homeowners and businesses who trusted us with their heavy lifting.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Hired Muscle Movers moved our 800lb gun safe upstairs without a single mark on the walls. Exceptional muscle and great care."</p>
+          <div class="reviewer-name">- Marcus T.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Super efficient house cleanout service! They arrived on short notice, cleared everything out, and left the place spotless."</p>
+          <div class="reviewer-name">- Sarah L.</div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Punctual, polite, and strong as can be. Handled our long-distance move seamlessly from start to finish. Highly recommend!"</p>
+          <div class="reviewer-name">- David K.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQS SECTION -->
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p>Have questions before your move? We have answers.</p>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <h4>What operational hours do you support?</h4>
+          <p>We operate 24/7 to accommodate urgent schedules, late-night corporate moves, and weekend cleanouts.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Do you move heavy specialty items like safes and pianos?</h4>
+          <p>Yes, heavy item moving is our core specialty. We have specialized equipment and trained personnel to move pianos, gun safes, and heavy machinery safely.</p>
+        </div>
+
+        <div class="faq-item">
+          <h4>Are long-distance moving services offered?</h4>
+          <p>Absolutely. Whether you are moving across Kansas or across the nation, we provide end-to-end long-distance transit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE MAP EMBED -->
+  <div class="map-section">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1843206.9617934125!2d-98.29448749999999!3d37.9676914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4c418bafc5979bff%3A0x9f81fd4c3344933b!2sHired%20Muscle%20Movers!5e1!3m2!1sen!2s!4v1784735603750!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 15px;">
+            <img src="https://hiredmuscleusa.com/wp-content/uploads/2024/10/627715334016-e1730831901913.png" alt="Logo">
+            <span class="brand-title">Hired Muscle Movers LLC</span>
+          </div>
+          <p>The heavy-lifting specialists taking the stress out of your move. Precision, professionalism, and grit.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="https://hiredmuscleusa.com/about-us/">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact Information</h4>
+          <ul class="contact-info-list">
+            <li><i class="fa-solid fa-location-dot"></i> 1605 Sunset Drive, Augusta, KS 67010 USA</li>
+            <li><i class="fa-solid fa-phone"></i> (316) 350-8104</li>
+            <li><i class="fa-solid fa-envelope"></i> hiredmuscleusa@gmail.com</li>
+            <li><i class="fa-solid fa-clock"></i> Working Hours: 24/7</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 The Ranking Geeks. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
